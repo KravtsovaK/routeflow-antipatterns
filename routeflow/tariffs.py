@@ -10,3 +10,8 @@ class TariffBook:
 
     def calculate(self, zone, weight, service):
         return self.rates[zone] * weight * self.factors[service]
+    def has_zone(self, zone):
+        return zone in self.rates
+
+    def has_service(self, service):
+        return service in self.factors

@@ -6,7 +6,7 @@ class ReceiptService:
     def receipt(self, number):
         item = self.store.get(number)
         return {"number": number, "service": item.service,
-                "amount": self.quotes.quote(item.zone, item.weight, item.service)}
+                "amount": item.amount}
 
 class DispatchService:
     def lane(self, booking):

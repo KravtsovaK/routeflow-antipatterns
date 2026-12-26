@@ -1,0 +1,22 @@
+test_express_then_standard (test_rf01.RF01.test_express_then_standard) ... ok
+test_standard_then_express (test_rf01.RF01.test_standard_then_express) ... ok
+test_two_bookings_same_weight (test_rf01.RF01.test_two_bookings_same_weight) ... ok
+test_new_rate_applies_to_new_booking (test_rf02.RF02.test_new_rate_applies_to_new_booking) ... ok
+test_new_rate_applies_without_refresh (test_rf02.RF02.test_new_rate_applies_without_refresh) ... ok
+test_receipt_amount_frozen_after_refresh (test_rf03.RF03.test_receipt_amount_frozen_after_refresh) ... ok
+test_receipt_amount_frozen_after_tariff_update (test_rf03.RF03.test_receipt_amount_frozen_after_tariff_update) ... ok
+test_receipt_equals_confirmed_amount (test_rf03.RF03.test_receipt_equals_confirmed_amount) ... ok
+test_bool_weight (test_rf03.Validation.test_bool_weight) ... ok
+test_failed_confirm_creates_no_booking (test_rf03.Validation.test_failed_confirm_creates_no_booking) ... ok
+test_non_integer_weight (test_rf03.Validation.test_non_integer_weight) ... ok
+test_unknown_zone_is_value_error (test_rf03.Validation.test_unknown_zone_is_value_error) ... ok
+test_zero_weight (test_rf03.Validation.test_zero_weight) ... ok
+test_dispatch (test_smoke.RouteTests.test_dispatch) ... ok
+test_express (test_smoke.RouteTests.test_express) ... ok
+test_receipt (test_smoke.RouteTests.test_receipt) ... ok
+test_standard (test_smoke.RouteTests.test_standard) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.001s
+
+OK
