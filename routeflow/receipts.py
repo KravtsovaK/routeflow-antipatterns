@@ -9,5 +9,7 @@ class ReceiptService:
                 "amount": item.amount}
 
 class DispatchService:
+    PRIORITY = frozenset({"express", "overnight"})
     def lane(self, booking):
-        return "priority" if booking.service == "express" else "regular"
+        return "priority" if booking.service in self.PRIORITY else "regular"
+    
