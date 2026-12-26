@@ -1,0 +1,50 @@
+test_express_then_standard (test_rf01.RF01.test_express_then_standard) ... FAIL
+test_standard_then_express (test_rf01.RF01.test_standard_then_express) ... FAIL
+test_two_bookings_same_weight (test_rf01.RF01.test_two_bookings_same_weight) ... FAIL
+test_dispatch (test_smoke.RouteTests.test_dispatch) ... ok
+test_express (test_smoke.RouteTests.test_express) ... ok
+test_receipt (test_smoke.RouteTests.test_receipt) ... ok
+test_standard (test_smoke.RouteTests.test_standard) ... ok
+
+======================================================================
+FAIL: test_express_then_standard (test_rf01.RF01.test_express_then_standard)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\user\Downloads\01_routeflow_python\01_routeflow_python\tests\test_rf01.py", line 17, in test_express_then_standard
+    self.assertEqual(q.quote("south", 3, "standard"), 240)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 480 != 240
+
+======================================================================
+FAIL: test_standard_then_express (test_rf01.RF01.test_standard_then_express)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\user\Downloads\01_routeflow_python\01_routeflow_python\tests\test_rf01.py", line 12, in test_standard_then_express
+    self.assertEqual(q.quote("north", 2, "express"), 400)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 200 != 400
+
+======================================================================
+FAIL: test_two_bookings_same_weight (test_rf01.RF01.test_two_bookings_same_weight)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\user\Downloads\01_routeflow_python\01_routeflow_python\tests\test_rf01.py", line 22, in test_two_bookings_same_weight
+    self.assertEqual((a["amount"], b["amount"]), (200, 400))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Tuples differ: (200, 200) != (200, 400)
+
+First differing element 1:
+200
+400
+
+- (200, 200)
+?       ^
+
++ (200, 400)
+?       ^
+
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.001s
+
+FAILED (failures=3)
