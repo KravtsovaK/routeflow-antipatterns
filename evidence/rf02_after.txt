@@ -1,0 +1,14 @@
+test_express_then_standard (test_rf01.RF01.test_express_then_standard) ... ok
+test_standard_then_express (test_rf01.RF01.test_standard_then_express) ... ok
+test_two_bookings_same_weight (test_rf01.RF01.test_two_bookings_same_weight) ... ok
+test_new_rate_applies_to_new_booking (test_rf02.RF02.test_new_rate_applies_to_new_booking) ... ok
+test_new_rate_applies_without_refresh (test_rf02.RF02.test_new_rate_applies_without_refresh) ... ok
+test_dispatch (test_smoke.RouteTests.test_dispatch) ... ok
+test_express (test_smoke.RouteTests.test_express) ... ok
+test_receipt (test_smoke.RouteTests.test_receipt) ... ok
+test_standard (test_smoke.RouteTests.test_standard) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.001s
+
+OK
