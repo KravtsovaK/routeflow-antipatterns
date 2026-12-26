@@ -1,0 +1,47 @@
+test_new_zone_at_runtime (test_cr04.CR04.test_new_zone_at_runtime) ... ERROR
+test_old_services_unchanged (test_cr04.CR04.test_old_services_unchanged) ... ok
+test_overnight_price_and_lane (test_cr04.CR04.test_overnight_price_and_lane) ... ERROR
+test_unknown_service_still_rejected (test_cr04.CR04.test_unknown_service_still_rejected) ... ok
+test_express_then_standard (test_rf01.RF01.test_express_then_standard) ... ok
+test_standard_then_express (test_rf01.RF01.test_standard_then_express) ... ok
+test_two_bookings_same_weight (test_rf01.RF01.test_two_bookings_same_weight) ... ok
+test_new_rate_applies_to_new_booking (test_rf02.RF02.test_new_rate_applies_to_new_booking) ... ok
+test_new_rate_applies_without_refresh (test_rf02.RF02.test_new_rate_applies_without_refresh) ... ok
+test_receipt_amount_frozen_after_refresh (test_rf03.RF03.test_receipt_amount_frozen_after_refresh) ... ok
+test_receipt_amount_frozen_after_tariff_update (test_rf03.RF03.test_receipt_amount_frozen_after_tariff_update) ... ok
+test_receipt_equals_confirmed_amount (test_rf03.RF03.test_receipt_equals_confirmed_amount) ... ok
+test_bool_weight (test_rf03.Validation.test_bool_weight) ... ok
+test_failed_confirm_creates_no_booking (test_rf03.Validation.test_failed_confirm_creates_no_booking) ... ok
+test_non_integer_weight (test_rf03.Validation.test_non_integer_weight) ... ok
+test_unknown_zone_is_value_error (test_rf03.Validation.test_unknown_zone_is_value_error) ... ok
+test_zero_weight (test_rf03.Validation.test_zero_weight) ... ok
+test_dispatch (test_smoke.RouteTests.test_dispatch) ... ok
+test_express (test_smoke.RouteTests.test_express) ... ok
+test_receipt (test_smoke.RouteTests.test_receipt) ... ok
+test_standard (test_smoke.RouteTests.test_standard) ... ok
+
+======================================================================
+ERROR: test_new_zone_at_runtime (test_cr04.CR04.test_new_zone_at_runtime)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\user\Downloads\01_routeflow_python\01_routeflow_python\tests\test_cr04.py", line 16, in test_new_zone_at_runtime
+    self.assertEqual(self.app.bookings.confirm("east", 2, "overnight")["amount"], 540)
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\Downloads\01_routeflow_python\01_routeflow_python\routeflow\bookings.py", line 35, in confirm
+    raise ValueError("invalid shipment")
+ValueError: invalid shipment
+
+======================================================================
+ERROR: test_overnight_price_and_lane (test_cr04.CR04.test_overnight_price_and_lane)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\user\Downloads\01_routeflow_python\01_routeflow_python\tests\test_cr04.py", line 10, in test_overnight_price_and_lane
+    o = self.app.bookings.confirm("north", 2, "overnight")
+  File "C:\Users\user\Downloads\01_routeflow_python\01_routeflow_python\routeflow\bookings.py", line 35, in confirm
+    raise ValueError("invalid shipment")
+ValueError: invalid shipment
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.004s
+
+FAILED (errors=2)
